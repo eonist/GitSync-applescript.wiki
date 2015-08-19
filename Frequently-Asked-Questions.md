@@ -1,5 +1,3 @@
-
-##FAQ:
 **Q: Where does GitSync store passwords?** <br/>
 A: GitSync does not store passwords, GitSync requests passwords from keychain
 
