@@ -10,8 +10,8 @@ A: The commit message is created based on the context of the change, and is sepa
 **Q: Should I avoid using other Git apps when GitSync is running?** <br/>
 A: Yes, its advisable to avoid git conflicts.
 
-**Q: Do I need to close the app down if I changed the repositories.xml file?** <br/>
-A: Yes, all changes to the repositories.xml file take effect at the opening of the app. 
+**Q: Can i update the repositories.xml file while the app is running?** <br/>
+A: Yes, go ahead, but make sure you add correct data, or els the app will throw an error. 
 
 **Q: Is the application heavy on the systems cpu?** <br/>
 A: You should be fine with a reasonable amount of repos and reasonably sized repos. The app does not parse through each repo and each file for changes, but instead rely on GIT's own "git status" call to figure out if a change has taken place.
