@@ -3,7 +3,7 @@
 
 - Use GitSync as a project managing tool, update the README.md file in your favourite text editor and save. Then moments later its updated on GitHub. Add todos, update the "whats new list", update the sales pitch. Or create many Todo lists and delegate among your team. All for free.
 
-- An Incremental approach to version controlling. 
+- An Incremental approach to version controlling. Meaning you can more closely see how the programming unfolds. How the programmer thinks and the process the programmer uses to tackle challenges.
 
 - The ultimate "clutter-free-memory-bank". Use Git more as an external memory bank. Ever created a piece of code that you may or may not need in the future, but you delete it since it will probably just clutter up your codebase. Well with GitSync you can just save it anywhere in your folders and GitSync will sync it up to the "your external memory bank"
 Then a few minutes later you just delete it on your computer. Now it will be deleted in the remote git swell but, being a version control system, it now has a record of its existence with the code intact. Which you can at a later time and place recover.
