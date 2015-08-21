@@ -1,4 +1,4 @@
-**Pro:**
+**Pros:**
 - Daisy chain git servers. Imagine your working on you macbook outside on the balcony. Then you point you GitSync app to your Mac mini that is inside you house. The mac mini also has GitSync running but points to Github and has its frequncy set to once per hour. The gitsync you have on your macbook is set to update every minute. Or Macbook --> iMac (at work) --> Mac mini --> GitHub. You can then seemlessly work on the iMac or the macbook when you feel like it. Everything is Sync'ed up. Need to go back to the macbook? No problem set the toggle to sync down all the latest changes, then toggle it back to sync up and your good to go. Remember to set the macbook toggle to sync down if you decide to keep the lid open. Git'Sync'ed'up <--- oh I see what you did right there.
 
 - Use GitSync as a project managing tool, update the README.md file in your favourite text editor and save. Then moments later its updated on GitHub. Add todos, update the "whats new list", update the sales pitch. Or create many Todo lists and delegate among your team. All for free.
@@ -14,6 +14,6 @@ Then a few minutes later you just delete it on your computer. Now it will be del
 
 - Plays really nice with mobile code editor with ftp support like: [Textastic](http://www.textasticapp.com), [Diet coda](https://panic.com/coda-ios/) and [Gusto](http://itunes.apple.com/us/app/gusto/id364906873?mt=8). Beam me up Scotty. 
 
-**Con:**
+**Cons:**
 - Best suited for small tight knit teams
 - Only works with mac
