@@ -1,6 +1,6 @@
 ###Pros:
 
-- **Apple's icloud, handoff, airdrop are all great services.** But they can be cumbersome to use, and unreliable. Dropbox is great but files can disapear and your at the mercy of the 5gb cap. GitSync on the other hand is free, has unlimited storage. And reliable as long as you keep the toggles correctly switched. 
+- **Apple's icloud, handoff, airdrop are all great services.** But they can be cumbersome to use, and unreliable. Dropbox is great but files can disapear and your at the mercy of the 5gb cap and you never know whos peeking at your files. GitSync on the other hand is free, has unlimited storage. And reliable as long as you keep the toggles correctly switched. 
 
 - **Seamlessly switch between ~~computers~~ devices.** Imagine your working on you macbook outside on the balcony. Then you point your GitSync app to your Mac mini that is inside your house. The mac mini also has GitSync running but points to Github and has its frequncy set to once per hour. The gitsync you have on your macbook is set to update every minute. Or Macbook --> iMac (at work) --> Mac mini --> GitHub. You can then seemlessly work on the iMac or the macbook when you feel like it. Everything is Sync'ed up. Need to go back to the macbook? No problem set the toggle to sync down all the latest changes, then toggle it back to sync up and your good to go. Remember to set the macbook toggle to sync down if you decide to keep the lid open. Or what about Iphone --> iMac --> GitHub, the possibilities are endless. Git'Sync'ed'up <--- oh I see what you did right there.
 
