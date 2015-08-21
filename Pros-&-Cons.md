@@ -1,5 +1,5 @@
 **Pro:**
-- Use GitSync as a project managing tool, update the README.md file in your favourite text editor and save. Then moments later its updated on GitHub. Add todos, update the "whats new list", update the sales pitch. Or create many Todo lists and delegate among your team. All for free. As long as GitHub remains free.
+- Use GitSync as a project managing tool, update the README.md file in your favourite text editor and save. Then moments later its updated on GitHub. Add todos, update the "whats new list", update the sales pitch. Or create many Todo lists and delegate among your team. All for free.
 
 - An Incremental approach to version controlling. 
 
