@@ -1,6 +1,6 @@
 **Whats new in version 0.9.3**  
 [New] 
-Now has support for "commit message descriptions"
+Now has support for "commit message descriptions"  
 [Fixed] 
 repo.xml URLs may now be partial or full
 
