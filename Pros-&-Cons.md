@@ -15,5 +15,6 @@ Then a few minutes later you just delete it on your computer. Now it will be del
 - **Plays really nice with mobile devices** Code editor with ftp support like: [Textastic](http://www.textasticapp.com), [Diet coda](https://panic.com/coda-ios/) and [Gusto](http://itunes.apple.com/us/app/gusto/id364906873?mt=8). Beam me up Scotty. 
 
 **Cons:**
-- Best suited for small tight knit teams
-- Only works with Apple computers
+- Best suited for small **"tight knit teams"**
+- Only works with **Apple computers**
+- May be best suited for working **indirectly** with bigger projects that require Forks, Complex merges, pull request etc. Say You use GitSync to a remote git on your local network before doing any major commits to the bigger project. The version controlling that happens before the actual version control so to speak.
