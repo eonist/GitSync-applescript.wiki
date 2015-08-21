@@ -8,5 +8,5 @@
 **Whats new in version 0.9.1**  
 [Fixed] Now works with files that has spaces in their name  
 
-Whats new in version 0.9.0  
+**Whats new in version 0.9.0**  
 Init
