@@ -21,7 +21,7 @@ Then a few minutes later you just delete it on your computer. Now it will be del
 
 - **Works well in teams** with a check in check out approach to version control systems
 
-- **The punchcard stats become more useful**, You can almost see when someone is going to the toilet. Orwell was right all along.
+- **The punchcard stats become more useful**, You can almost see when someone is going to the toilet. Orwell was right all along. <-- insert Orwellian spoke illustration here
 
 - **Plays really nice with mobile devices** Code editor with ftp support like: [Textastic](http://www.textasticapp.com), [Diet coda](https://panic.com/coda-ios/) and [Gusto](http://itunes.apple.com/us/app/gusto/id364906873?mt=8). Beam me up Scotty. 
 
