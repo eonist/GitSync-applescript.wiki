@@ -1,4 +1,9 @@
 ###Pros:
+
+- **Live wiki editing** Clone the GitHub wiki repo and edit them with TextEdit and sync them with GitSync
+
+- **If you have a habit of committing early and often.** This way you can let people see how the magic happened. 
+
 - **Version control everything** Version control not only code projects but your diary, research, book reviews, todo lists, school projects with granted access for your fellow students.
 
 - **Use GitSync as a cloud Todo list.** Start a private git repo named "Todo" at [BitBucket](http://www.bitbucket.org), then sync this down with GitSync. Then open TextEdit in OS X. Then add the your todos with [this syntax](https://help.github.com/articles/writing-on-github/#task-lists) to the readme.md file. Then when all is ready to go. Just click save in TextEdit and watch it magically appear on your daisy-chained GitSync computers and on BitBucket
@@ -21,6 +26,7 @@ Then a few minutes later you just delete it on your computer. Now it will be del
 - **Plays really nice with mobile devices** Code editor with ftp support like: [Textastic](http://www.textasticapp.com), [Diet coda](https://panic.com/coda-ios/) and [Gusto](http://itunes.apple.com/us/app/gusto/id364906873?mt=8). Beam me up Scotty. 
 
 **Cons:**
+- Formal of circumstances (public projects with large numbers of users, developers, or high developer turnover). For a less formal usage, like say this project You should let people see what really happened.
 - Best suited for small **"tight knit teams"**
 - Only works with **Apple computers**
 - May be best suited for working **indirectly** with bigger projects that require Forks, Complex merges, pull request etc. Say You use GitSync to a remote git on your local network before doing any major commits to the bigger project. The version controlling that happens before the actual version control so to speak.
