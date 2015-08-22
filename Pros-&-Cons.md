@@ -1,4 +1,5 @@
 ###Pros:
+- **Use GitSync as a cloud Todo list.** Start a private git repo named "Todo" at [BitBucket](http://www.bitbucket.org), then sync this down with GitSync. Then open TextEdit in OS X. Then add the your todos with [this syntax](https://help.github.com/articles/writing-on-github/#task-lists) to the readme.md file. Then when all is ready to go. Just click save in TextEdit and watch it magically appear on your daisy-chained GitSync computers and on BitBucket
 
 - **Apple's icloud, handoff, airdrop are all great services.** But they can be cumbersome to use, and unreliable. Dropbox is great but files can disapear and your at the mercy of the 5gb cap and you never know whos peeking at your files. GitSync on the other hand is free, has unlimited storage. And reliable as long as you keep the toggles correctly switched. 
 
