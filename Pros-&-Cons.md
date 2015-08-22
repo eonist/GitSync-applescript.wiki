@@ -1,5 +1,7 @@
 ###Pros:
 
+- **Spend time coding not fiddeling with git commits** 
+
 - **Live wiki editing** add the "GitHub wiki repo" to GitSync and edit the wiki with TextEdit in OS X then let GitSync handle the syncing in the background
 
 - **If you have a habit of committing early and often.** This way you can let people see how the magic happened. 
@@ -29,4 +31,5 @@ Then a few minutes later you just delete it on your computer. Now it will be del
 - Formal of circumstances (public projects with large numbers of users, developers, or high developer turnover). For a less formal usage, like say this project You should let people see what really happened.
 - Best suited for small **"tight knit teams"**
 - Only works with **Apple computers**
+- Not Suited for commit message perfectionist. Although you can always add a comment to the commit message. That no one will ever read.  
 - May be best suited for working **indirectly** with bigger projects that require Forks, Complex merges, pull request etc. Say You use GitSync to a remote git on your local network before doing any major commits to the bigger project. The version controlling that happens before the actual version control so to speak.
