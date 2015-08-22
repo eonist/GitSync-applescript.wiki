@@ -1,0 +1,1 @@
+When migrating GitSync to amnative app, impliment libgit2, this way you wont he required to instal git on the computer. 
