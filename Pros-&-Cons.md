@@ -1,4 +1,5 @@
 ###Pros:
+- **Use GitSync & BitBucket as your own free "PasteBin"** for little snippets of code or text that keep cropping up on your computer that you odd to also have access to on your iPad and iPhone. 
 
 - **Stay competitive** In the future you better make sure your not spending your time doing repetitious task that could easily be done by a robot. Like the GitSync robot. <-- insert Robot illustration here
 
@@ -14,7 +15,7 @@
 
 - **Apple's icloud, handoff, airdrop are all great services.** But they can be cumbersome to use, and unreliable. Dropbox is great but files can disapear and your at the mercy of the 5gb cap and you never know whos peeking at your files. GitSync on the other hand is free, has unlimited storage. And reliable as long as you keep the toggles correctly switched. 
 
-- **Seamlessly switch between ~~computers~~ devices.** Imagine your working on you macbook outside on the balcony. Then you point your GitSync app to your Mac mini that is inside your house. The mac mini also has GitSync running but points to Github and has its frequncy set to once per hour. The gitsync you have on your macbook is set to update every minute. Or Macbook --> iMac (at work) --> Mac mini --> GitHub. You can then seemlessly work on the iMac or the macbook when you feel like it. Everything is Sync'ed up. Need to go back to the macbook? No problem set the toggle to sync down all the latest changes, then toggle it back to sync up and your good to go. Remember to set the macbook toggle to sync down if you decide to keep the lid open. Or what about Iphone --> iMac --> GitHub, the possibilities are endless. Git'Sync'ed'up <--- oh I see what you did right there.
+- **Seamlessly switch between devices.** Imagine your working on you macbook outside on the balcony. Then you point your GitSync app to your Mac mini that is inside your house. The mac mini also has GitSync running but points to Github and has its frequncy set to once per hour. The gitsync you have on your macbook is set to update every minute. Or Macbook --> iMac (at work) --> Mac mini --> GitHub. You can then seemlessly work on the iMac or the macbook when you feel like it. Everything is Sync'ed up. Need to go back to the macbook? No problem set the toggle to sync down all the latest changes, then toggle it back to sync up and your good to go. Remember to set the macbook toggle to sync down if you decide to keep the lid open. Or what about Iphone --> iMac --> GitHub, the possibilities are endless. Git'Sync'ed'up <--- oh I see what you did right there.
 
 - **Use GitSync as a project managing tool** Update the README.md file in your favourite text editor and save. Then moments later its updated on GitHub. Add todos, update the "whats new list", update the "sales pitch". Or create many Todo lists and delegate among your team. [TextExpander](http://www.TextExpander.com) will aid in being productive.  
 
