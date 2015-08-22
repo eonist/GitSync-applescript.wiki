@@ -1,6 +1,6 @@
 ###Pros:
 
-- **Live wiki editing** Clone the GitHub wiki repo and edit them with TextEdit and sync them with GitSync
+- **Live wiki editing** add the "GitHub wiki repo" to GitSync and edit the wiki with TextEdit in OS X then let GitSync handle the syncing in the background
 
 - **If you have a habit of committing early and often.** This way you can let people see how the magic happened. 
 
