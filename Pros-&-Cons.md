@@ -1,5 +1,5 @@
 ###Pros:
-- **Look ma no hands** Git sync works in the background. Regardless of what app your working in it will always keep the wheels churning and keep backing up your precious work.
+- **Look ma no hands** GitSync works in the background. Regardless of what app your working in it will always keep the wheels churning and keep backing up your precious work.
 
 - **Find deleted files** If you delete a file and you want to recover this at some point. All you have to do is search for the file among commit messages. GitHub does not offer this, so you will have to use terminal. But it is possible.
 
