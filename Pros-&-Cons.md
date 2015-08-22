@@ -12,7 +12,7 @@
 
 - **Stay competitive** In the future you better make sure your not spending your time doing repetitious task that could easily be done by a robot. Like the GitSync robot. <-- insert Robot illustration here
 
-- **Spend your valuable time coding** , not fiddling with commit messages, adding files, pushing, pulling, merging, removing, updating status. If you add up all the time you spend in git, it will amount to a lot of hours you could have spent solving the real problems of the world. 
+- **Spend your valuable time coding** , not fiddling with commit messages, adding files, pushing, pulling, merging, removing, updating status, checking out, forking... any more? If you add up all the time you spend in git, it will amount to a lot of hours you could have spent solving the real problems of the world. 
 
 - **Live wiki editing** add the "GitHub wiki repo" to GitSync and edit the wiki with TextEdit in OS X then let GitSync handle the syncing in the background
 
