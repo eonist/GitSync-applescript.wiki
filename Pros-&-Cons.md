@@ -1,4 +1,7 @@
 ###Pros:
+
+- **Git for dummies** You don't need a PHD from MIT in computer forensic to be good with git. All GitSync requires is being able to create a repo on GitHub and then copying this path into GitSync, GitSync will then take care of the rest.
+
 - **Make Git really awesome** Git should be fun, coding should be fun. GitSync makes life easier so you can focus on the fun parts!
 
 - **Look ma no hands** GitSync works in the background. Regardless of what app your working in it will always keep the wheels churning and keep backing up your precious work.
