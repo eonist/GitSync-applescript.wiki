@@ -25,10 +25,8 @@ terminal outputs: testing,abc
 2. Open terminal-panel in Atom: shift+cmd+t
 3. Use TextExpander to map the word "osa" to "osascript " and use enter as your trigger. Trigger this.
 4. Paste the full path into the terminal-panel and hit enter.
+5. Next time you want to debug you just just press up and enter to repeat the last terminal call
 
 Now you are running the applescript from Atom, with call-backs and log etc. 
 You can now debug applescript in Atom. 
 
-**Here is the applescript language snippets in Atom:**
-
-<img width="1109" alt="screen shot 2015-08-23 at 16 46 02" src="https://cloud.githubusercontent.com/assets/11816788/9428708/cec506b4-49b7-11e5-980a-104a0b51ad1d.png">
