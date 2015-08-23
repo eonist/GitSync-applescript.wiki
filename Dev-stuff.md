@@ -18,3 +18,17 @@ In terminal type:
 osascript /path/to/your.applescript "testing" "abc"
 ```
 terminal outputs: testing,abc
+
+**In atom you can instal terminal-panel which gives you a small terminal at the bottom of atom.**
+
+1. Hit ctrl + shift + c to copy the full path of the file you have in focus in Atom 
+2. Open terminal-panel in Atom: shift+cmd+t
+3. Use TextExpander to map the word "osa" to "osascript " and use enter as your trigger. Trigger this.
+4. Paste the full path into the terminal-panel and hit enter.
+
+Now you are running the applescript from Atom, with call-backs and log etc. 
+You can now debug applescript in Atom. 
+
+Here is the applescript language snippets in Atom:
+
+<img width="1109" alt="screen shot 2015-08-23 at 16 46 02" src="https://cloud.githubusercontent.com/assets/11816788/9428708/cec506b4-49b7-11e5-980a-104a0b51ad1d.png">
