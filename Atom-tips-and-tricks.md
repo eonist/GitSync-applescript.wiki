@@ -1,8 +1,12 @@
-Atom Markdown Preview: (.txt .md etc)
+Atom Markdown Preview: (.txt .md etc) (very important)
 ``` 
 ctrl-shift-m  
 ```
-Atom quick file finder:
+Command pallet: (very important)
+```
+cmd-shift-p
+```
+Atom quick file finder:(very important)
 ``` 
 cmd-t 
 ```
