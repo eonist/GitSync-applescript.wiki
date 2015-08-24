@@ -43,7 +43,7 @@ Then a few minutes later you just delete it on your computer. Now it will be del
 - **Plays really nice with mobile devices** Code editor with ftp support like: [Textastic](http://www.textasticapp.com), [Diet coda](https://panic.com/coda-ios/) and [Gusto](http://itunes.apple.com/us/app/gusto/id364906873?mt=8). Beam me up Scotty. 
 
 **Cons:**
-- **Too many commits!!!**Some like fewer commits, since git is built upon the core concept of snapshots, this is probably the best unique feature of GIT. So maybe you do:  
+- **Too many commits** Some like fewer commits, since git is built upon the core concept of snapshots, this is probably the best unique feature of GIT. So maybe you do:  
 1. Commit interval : "lunch time", "mid working day", "leaving work", "before bed time"  
 2. Push interval : "mid working day","before bed time"  
 Commit early and often remember?  
