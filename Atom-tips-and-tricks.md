@@ -10,6 +10,10 @@ Atom quick file finder: **IMPORTANT**
 ``` 
 cmd-t 
 ```
+Atom quick finder, only active pans **IMPORTANT**
+```
+cmd-B
+```
 Move the current line up or down:
 ```
 ctrl-cmd-up, ctrl-cmd-down
