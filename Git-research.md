@@ -39,6 +39,6 @@ In the simplest terms, git pull does a git fetch followed by a git merge.
 
 **Manual clone:**  
 git init  
-git remote add origin PATH/TO/REPO  
+git remote add origin https://github.com/user/test   
 git fetch  
 git checkout -t origin/master  
