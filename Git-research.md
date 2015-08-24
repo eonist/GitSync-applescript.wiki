@@ -1,5 +1,8 @@
 Very good: https://www.atlassian.com/git/tutorials    
 
+**Add**  
+Caution when you delete a local file, don't use: git add *, you must specify the exact file  
+
 **Attach a remote location to the local git:**  
 git remote add origin https://github.com/user/test.git  
 
@@ -17,7 +20,8 @@ git status
 git commit -m "created index file"  
 
 **Push** Uploads the current from the local git commits to the   remote git  
- git push origin master
+git push origin master  
+caution: you may want to do a "git fetch origin master" after a push, to arrive at the same point in time as the remote, as an alternative you can just push again and you will arrive at the the same point in time as the remote.
 
 **Pull** Download remote commits to local repo  
 git pull origin master
