@@ -43,8 +43,6 @@ In the simplest terms, git pull does a git fetch followed by a git merge.
 "git checkout master" <-- Downloads all the **files** from the remote repo  
 "git fetch origin master" <-- Again to download the latest .git data  
 
-- [ ] Todo: try this when the original folder is not empty  
-
 **Clone into a pre existing folder in OS X: must be empty**  (can't have preexisting files)  
 git clone https://github.com/eonist/testing.git /Users/John/test
 
