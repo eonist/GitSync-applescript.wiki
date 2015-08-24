@@ -1,3 +1,7 @@
+###Git research  
+
+Very good: https://www.atlassian.com/git/tutorials    
+
 **Attach a remote location to the local git:**  
 git remote add origin https://github.com/user/test.git  
 
