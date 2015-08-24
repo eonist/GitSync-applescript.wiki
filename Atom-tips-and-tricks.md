@@ -10,7 +10,7 @@ Atom quick file finder: **IMPORTANT**
 ``` 
 cmd-t 
 ```
-Atom quick finder, only active pans **IMPORTANT**
+Atom quick finder (only active pans) **IMPORTANT**
 ```
 cmd-B
 ```
