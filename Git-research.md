@@ -17,7 +17,7 @@ git commit -m "created index file"
 **Go into the folder** (your in the user dir, use ../to get backward):
 cd desktop/test
 
-**Uploads the current** from the local git commits to the   remote git
+**Uploads the current** from the local git commits to the   remote git  
  git push origin master
 
 **Download remote commits** to local repo  
