@@ -44,8 +44,8 @@ Then a few minutes later you just delete it on your computer. Now it will be del
 
 **Cons:**
 - **Too many commits** Some like fewer commits, since git is built upon the core concept of snapshots, this is probably the best unique feature of GIT. So maybe you do:  
-1. Commit interval : "lunch time", "mid working day", "leaving work", "before bed time"  
-2. Push interval : "mid working day","before bed time"  
+1) Commit interval : "lunch time", "mid working day", "leaving work", "before bed time"  
+2) Push interval : "mid working day","before bed time"  
 Commit early and often remember?  
 - Formal of circumstances (public projects with large numbers of users, developers, or high developer turnover). For a less formal usage, like say this project You should let people see what really happened.
 - Best suited for small **"tight knit teams"**
