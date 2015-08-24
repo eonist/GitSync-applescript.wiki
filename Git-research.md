@@ -2,11 +2,11 @@
 git remote add origin https://github.com/user/test.git
 
 **Get a log of what is new**, less verbose with pretty oneline  
-git log --pretty=oneline
+git log --pretty=oneline  
 
 **Set your name and email**  
-git config --global user.email you@example.com
-git config --globaluser.name “username”
+git config --global user.email you@example.com  
+git config --globaluser.name “username”  
 
 **Current status**  
 git status
@@ -25,20 +25,20 @@ git pull origin master
 /usr/local/git/bin/git push https://user:pass@github.com/eonist/test.git master
 
 **Attach remote repo**: (ssh)  
-git remote rm origin
-git remote add origin 'git@github.com:username/repo.git'  
+git remote rm origin    
+git remote add origin 'git@github.com:username/repo.git'    
 Maybe:  
-git remote set-url origin git@github.com:user/test.git
-git remote set-url origin https://user:pass@github.com/user/test.git
+git remote set-url origin git@github.com:user/test.git  
+git remote set-url origin https://user:pass@github.com/user/test.git  
 
 **Cherry:**  
-git cherry -v https://user:password@github.com/user/test.git ma
+git cherry -v https://user:password@github.com/user/test.git ma  
 
 **Pull:**  
-In the simplest terms, git pull does a git fetch followed by a git merge.
+In the simplest terms, git pull does a git fetch followed by a git merge.  
 
 **Manual clone:**  
-git init
-git remote add origin PATH/TO/REPO
-git fetch
-git checkout -t origin/master
+git init  
+git remote add origin PATH/TO/REPO  
+git fetch  
+git checkout -t origin/master  
