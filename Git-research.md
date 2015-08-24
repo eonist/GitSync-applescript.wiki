@@ -1,9 +1,7 @@
 Very good: https://www.atlassian.com/git/tutorials    
 
 **Add**  
-```
-git add *
-```
+git add * 
 Caution when you delete a local file, don't use: git add *, you must specify the exact file  
 
 **Attach a remote location to the local git:**  
