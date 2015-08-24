@@ -22,7 +22,7 @@ cd desktop/test
 
 **Download remote commits** to local repo  
 git pull origin master
-/usr/local/git/bin/git push https://user:pass@github.com/eonist/test.git master
+/usr/local/git/bin/git push https://user:pass@github.com/user/test.git master
 
 **Attach remote repo**: (ssh)  
 git remote rm origin    
