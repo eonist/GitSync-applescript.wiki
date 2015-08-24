@@ -37,8 +37,11 @@ git cherry -v https://user:password@github.com/user/test.git ma
 **Pull:**  
 In the simplest terms, git pull does a git fetch followed by a git merge.  
 
-**Manual clone:**  
-git init  
-git remote add origin https://github.com/user/test   
-git fetch  
-git checkout -t origin/master  
+**Manual clone** ( same as clone but differs in that it clones into an existing folder):  
+"git init" <--Installs the invisible .git folder   
+"git remote add origin https://github.com/eonist/testing.git" <-- attach a remote repo  
+"git fetch origin master" <--Download the latest .git data  
+"git checkout master" <-- Downloads all the **files** from the remote repo  
+"git fetch origin master" <-- Again to download the latest .git data  
+
+- [ ] Todo: try this when the original folder is not empty
