@@ -1,21 +1,18 @@
 **Attach a remote location to the local git:**  
 git remote add origin https://github.com/user/test.git  
 
-**Get a log of what is new**, less verbose with pretty oneline  
+**Log** (get the latest log of what is new), less verbose with pretty oneline  
 git log --pretty=oneline  
 
 **Set your name and email**  
 git config --global user.email you@example.com  
 git config --globaluser.name “username”  
 
-**Current status**  
+**Status** (get the current status)  
 git status
 
-**Commit current changes w/ msg**  
-git commit -m "created index file"
-
-**Go into the folder** (your in the user dir, use ../to get backward):  
-cd desktop/test
+**Commit** current changes w/ msg  
+git commit -m "created index file"  
 
 **Push** Uploads the current from the local git commits to the   remote git  
  git push origin master
@@ -45,3 +42,6 @@ In the simplest terms, git pull does a git fetch followed by a git merge.
 "git fetch origin master" <-- Again to download the latest .git data  
 
 - [ ] Todo: try this when the original folder is not empty
+
+**Go into the folder** (your in the user dir, use ../to get backward):  
+cd desktop/test
