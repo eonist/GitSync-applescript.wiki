@@ -14,7 +14,7 @@ git status
 **Commit current changes w/ msg**  
 git commit -m "created index file"
 
-**Go into the folder** (your in the user dir, use ../to get backward):
+**Go into the folder** (your in the user dir, use ../to get backward):  
 cd desktop/test
 
 **Uploads the current** from the local git commits to the   remote git  
