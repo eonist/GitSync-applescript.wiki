@@ -1,7 +1,7 @@
 **Attach a remote location to the local git:**  
 git remote add origin https://github.com/user/test.git
 
-**Get a log of what is new**, less verbose with pretty oneline
+**Get a log of what is new**, less verbose with pretty oneline  
 git log --pretty=oneline
 
 **Set your name and email**  
