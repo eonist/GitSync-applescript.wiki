@@ -43,3 +43,7 @@ Select the next word in the document that is the same as the currently selected 
 ```
 cmd-D
 ```
+Select all the text inside the current brackets
+```
+ctrl-cmd-m
+```
