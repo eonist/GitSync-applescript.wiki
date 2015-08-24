@@ -1,4 +1,5 @@
 ###Pros:
+**Artificial intelligent Git syncing** don't think just do
 
 - **GitSync works great with the fantastic [Atom](http://www.atom.io)** Which has git built in, sort of, its not GitSync but one great feature that Atom has concerning git, is that it shows which files are changed local as orange, new un-added files as green. And files that are up to date, both locally and remotely as grey. Where does GitSync come in you ask? Well Orange files suddenly become grey, Green files suddenly become grey. This means you don't have to lift a finger. GitSync is handling all the git chores for you. 
 
