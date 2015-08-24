@@ -36,7 +36,7 @@ git cherry -v https://user:password@github.com/user/test.git ma
 **Pull:**  
 In the simplest terms, git pull does a git fetch followed by a git merge.  
 
-**Manual clone** ( same as clone but differs in that it clones into an existing folder):  
+**Manual clone** ( supports pre existing files in the folder):  
 "git init" <--Installs the invisible .git folder   
 "git remote add origin https://github.com/eonist/testing.git" <-- attach a remote repo  
 "git fetch origin master" <--Download the latest .git data  
@@ -45,7 +45,7 @@ In the simplest terms, git pull does a git fetch followed by a git merge.
 
 - [ ] Todo: try this when the original folder is not empty  
 
-**Clone into a pre-exisiting folder in OSX:**  
+**Clone into a pre existing folder in OS X: must be empty**  (can't have preexisting files)  
 git clone https://github.com/eonist/testing.git /Users/John/test
 
 **Go into the folder** (your in the user dir, use ../to get backward):  
