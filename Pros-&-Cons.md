@@ -1,6 +1,6 @@
 ###Pros:
 - **Artificial intelligent Git syncing** don't think just do
-
+- Mirror git repos in bitbucket and github, when one is unavialable
 - **GitSync works great with the fantastic [Atom](http://www.atom.io)** Which has git built in, sort of, its not GitSync but one great feature that Atom has concerning git, is that it shows which files are changed local as orange, new un-added files as green. And files that are up to date, both locally and remotely as grey. Where does GitSync come in you ask? Well Orange files suddenly become grey, Green files suddenly become grey. This means you don't have to lift a finger. GitSync is handling all the git chores for you. 
 
 - **Git for dummies** You don't need a PHD from MIT in computer forensic to be good with git. All GitSync requires is being able to create a repo on GitHub and then copying this path into GitSync, GitSync will then take care of the rest.
