@@ -1,6 +1,27 @@
 ###Pros:
 - **Artificial intelligent Git syncing** don't think just do
-- Mirror git repos in bitbucket and github, when one is unavialable
+Mirror git repos in bitbucket and github, when one is unavialable, because of ddos attacks from china, the other is fully operational
+
+- **Mirror you work onto different stations**, ipad in the garden, imac in the home office, macbook on the sofa, so you can work seemlessly between devices, even offline. If you need privacy.
+
+- **The problem with git is just that its to complex**.  
+too unaprochable for the regular guy or gal, all normal people want to do is :
+
+1. download
+2. upload
+3. use online change
+4. use a local change 
+5. Use a mix of local and online change
+
+ GitSync solves this by only querrying the user for attention in 1 conflict senario:
+
+Conflict senario: 
+You changed doc.text locally, but someone also changed the remote doc.txt. 
+A. Use your version everywhere, disregard online changes
+B. Use their version everywhere, disregard your local version
+C. Use both versions by opening up both documents and manually making one version your happy with, then use this everywhere
+
+
 - **GitSync works great with the fantastic [Atom](http://www.atom.io)** Which has git built in, sort of, its not GitSync but one great feature that Atom has concerning git, is that it shows which files are changed local as orange, new un-added files as green. And files that are up to date, both locally and remotely as grey. Where does GitSync come in you ask? Well Orange files suddenly become grey, Green files suddenly become grey. This means you don't have to lift a finger. GitSync is handling all the git chores for you. 
 
 - **Git for dummies** You don't need a PHD from MIT in computer forensic to be good with git. All GitSync requires is being able to create a repo on GitHub and then copying this path into GitSync, GitSync will then take care of the rest.
