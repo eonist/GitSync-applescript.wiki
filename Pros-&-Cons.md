@@ -10,7 +10,7 @@ too unaprochable for the regular guy or gal, all normal people want to do is :
 1. download
 2. upload
 3. use online change
-4. use a local change 
+4. use a local change
 5. Use a mix of local and online change
 
  GitSync solves this by only querrying the user for attention in 1 conflict senario:
