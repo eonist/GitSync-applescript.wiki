@@ -35,7 +35,7 @@ Maybe:
 git remote set-url origin git@github.com:user/test.git  
 git remote set-url origin https://user:pass@github.com/user/test.git  
 
-**Cherry:**  
+**Cherry:** (can be used to assert if there are any local commits ready to be pushed)  
 git cherry -v https://user:password@github.com/user/test.git ma  
 
 **Pull:**  
