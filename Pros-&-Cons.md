@@ -36,7 +36,7 @@
 - **The ultimate "clutter-free-memory-bank".** Use Git more as an external memory bank. Ever created a piece of code that you may or may not need in the future, but you delete it since it will probably just clutter up your codebase. Well with GitSync you can just save it anywhere in your folders and GitSync will sync it up to the "your external memory bank"
 Then a few minutes later you just delete it on your computer. Now it will be deleted in the remote git swell but, being a version control system, it now has a record of its existence with the code intact. Which you can at a later time and place recover.
 
-- **Works well in teams** with a check in check out approach to version control systems
+- **Works well in teams** gitsync has a built it conflict resolve wizzard that will take care of files that has been left behæind the progress of your colleges. 
 
 - **The punchcard stats become more useful**, You can almost see when someone is going to the toilet. Orwell was right all along. <-- insert Orwellian spook illustration here
 
