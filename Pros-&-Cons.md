@@ -1,5 +1,5 @@
 ###Pros:
-- **Manage wikis** Manage Wikis in Atom.io and then let Gitsync work in the background, updating the wiki live. Or use a Todo list in the readme.md section of the project and project manage from the front page of the github project. By the way this wiki is written "LIVE" with the Atom editor + GitSync.
+- **Manage wikis** Manage Wikis in Atom.io and then let Gitsync work in the background, sinc github wiki has its own git url you can updating the wiki live. Or use a Todo list in the readme.md section of the project and project manage from the front page of the github project. By the way this wiki is written "LIVE" with the Atom editor + GitSync.
 
 - **Artificial intelligent Git syncing** don't think just do
 Mirror git repos in bitbucket and github, when one is unavialable, because of ddos attacks from china, the other is fully operational
