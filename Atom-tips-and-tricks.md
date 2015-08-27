@@ -48,4 +48,7 @@ Select all the text inside the current brackets
 ctrl-cmd-m
 ```
 
-- You can also find and replace throughout your entire project if you invoke the panel with cmd-shift-F
+You can also find and replace throughout your entire project if you invoke the panel with 
+```
+cmd-shift-F
+```
