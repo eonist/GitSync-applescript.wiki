@@ -1,0 +1,1 @@
+- **Execute applescript from Atom** You can use the package: Atom-script, install under Settings - Packages, search for applescript
