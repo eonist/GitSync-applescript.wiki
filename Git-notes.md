@@ -4,7 +4,8 @@
 
 - Merging
 
-- Resetting
+- Resetting. 
+git reset is designed to undo local changes
 
 - reverting. 
 Generate a new commit that undoes all of the changes introduced in <commit>, then apply it to the current branch.
