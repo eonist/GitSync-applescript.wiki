@@ -8,7 +8,7 @@
 git reset is designed to undo local changes
 
 - reverting. 
-Generate a new commit that undoes all of the changes introduced in <commit>, then apply it to the current branch.
+Generate a new commit that undoes all of the changes introduced in <commit>, then apply it to the current branch. reverting is designed to safely undo a public commit, 
 
 - Checking out  
 Checkout is a way to move back and forward in your code history.  
