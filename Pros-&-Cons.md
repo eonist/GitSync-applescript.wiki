@@ -1,7 +1,7 @@
 ###Pros:
 - **GitSync and Atom.io hand in hand** Atom.io Editor instantly loads files that are updated with GitSync, so the work is ready for you as you left it at your work desk.
  
-- **Motivation increases** when you have more commits, When you look at your github contributions panel and see alot of commits, its easier to understand if you really have worked alot, have a few days with few commits. Where you feel you worked alot. Well numbers dont lie, better start turning in more code to your project. One of the biggest problems with a centralized communication platform is that it's very easy to feel productive when you're not. get that commit number up to at least double digits before you call it a day.
+- **Motivation increases** when you have more commits, When you look at your github contributions panel and see alot of commits, its easier to understand if you really have worked alot, did you spend your day on soundcloud or did you do some actual work? Well numbers dont lie, better start turning in more code to your project. One of the biggest problems with a centralized communication platform is that it's very easy to feel productive when you're not. get that commit number up to at least double digits before you call it a day. Have an off day? Well the first commit is often the hardest, then they just keep rolling out.
 
 - **Manage wikis** in Atom.io and then let Gitsync Do the rest, since github wiki has its own git url, you can update the wiki as you would a git project. Or use a Todo list in the readme.md section of the project and project manage from the front page of the github project. By the way this wiki is written "LIVE" with the Atom editor + GitSync.
 
