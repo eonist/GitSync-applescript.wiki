@@ -31,3 +31,5 @@ Now you are running the applescript from Atom, with call-backs and log etc.
 You can now debug applescript in Atom. 
 
 Atom Applescript snippet overview [here](https://github.com/eonist/GitSync/issues/34) 
+
+**You can now use Atom-script** Which is a package that allows you to run scripts in all the common script languages directly from atom. Hello applescript! 
