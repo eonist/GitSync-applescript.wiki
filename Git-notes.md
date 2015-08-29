@@ -22,7 +22,7 @@ The git checkout command serves three distinct functions: checking out files, ch
 
 - Workflows
 
-- Resolving conflicts
+- **Resolving conflicts**
 
 - **Clean**
 
