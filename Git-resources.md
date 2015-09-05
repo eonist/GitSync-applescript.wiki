@@ -5,15 +5,13 @@ http://www.git-tower.com/learn/videos
 Beginners step by step 150 pages yikes:  
 http://www.git-tower.com/learn/ebook/mac
 
-###Books:¨
-
+###Books:
 Introducing GitHub A NonTechnical Guide  
 OReilly.Version.Control.With.Git.May.2009  
 OReilly.Version.Control.With.Git.May.2009  
 Packt.Git.Version.Control.for.Everyone.2013  
 
 ###Videos:
-
 Git & GitHub  
 GIT Training Video Tutorial, Learning - (Infinite Skills)  
 GitAndGitHubLiveLessons  
