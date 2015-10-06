@@ -27,3 +27,6 @@ A: I use [Textastic](http://www.textasticapp.com) a lot on my iPhone and iPad. T
 
 **Q: How do i get GitSync to work with iCloud?**  
 A: Find the path to your ICloud Textastic folder, drag n drop the folder to terminal is a good way to do this. The textastic folder is under ~/Library/Mobile Documents/Textastic/ Then when you have the path, use this path in the repo.xml file. The current beta doesnt allow spaces in the path so escape the space with a backslash \
+
+**Q: What happens if there are changes to a doc on the mac that has not propegated to the ipad, and then you edit the ipad version?**
+A: IOS it self will show a window where you are asked which version to use. 
