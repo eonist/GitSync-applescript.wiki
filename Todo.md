@@ -31,7 +31,7 @@
  - [ ] Move testing repo to bitbucket
  - [ ] Use the new load method in ScriptLoader for GitSync and its git libs
  - [ ] Move the git lib folder into the shell lib folder
- - [ ] Fix version numbering
+ - [ ] Fix version numbering 0.9.61 and then 0.9.62 etc
  - [x] Design GitSync Icon Design in illustrator
  - [x] Research git merging techniques on google
  - [x] Research stashing
