@@ -26,7 +26,7 @@
  - [ ] Try to merge two branches together with rebase with many commits
  - [ ] Optional custom commit and push intervals
  - [ ] Display dialog boxes when errors occur [here](https://github.com/eonist/GitSync/issues/24)  
- - [ ] Research if you can change an applescript icon with an applescript
+ - [ ] ~~Research if you can change an applescript icon with an applescript~~
  - [ ] Shorten the todo lines to fit the wiki format better
  - [ ] Move testing repo to bitbucket
  - [ ] Use the new load method in ScriptLoader for GitSync and its git libs
