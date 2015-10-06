@@ -1,0 +1,2 @@
+**How to use GitSync with XCode?**
+XCode provides its own Git interface, however you can use GitSync with Xcode by organizing your filestructure semi manually [See Xcode Research](https://github.com/eonist/research/wiki/XCode-Research) Then add a .gitignore to your project, that ignores all files related to xcode projects except .swift files. Happy Gitsyncing.
