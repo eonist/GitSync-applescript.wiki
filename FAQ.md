@@ -8,7 +8,7 @@ A: You can always compile the .app yourself. Download the GitSync from the link 
 A: The commit message is created based on the context of the change, and is separated into two parts the commit title is a short summary of the changes, and the description part contains more fine grained information about the change. 
 
 **Q: Should I avoid using other Git apps when GitSync is running?** <br/>
-A: Yes, its advisable to avoid git conflicts.
+A: You may, It shouldn't be a problem.
 
 **Q: Can i update the repositories.xml file while the app is running?** <br/>
 A: Yes, go ahead, but make sure you add correct data, or els the app will throw an error. 
